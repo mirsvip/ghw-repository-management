@@ -1,0 +1,28 @@
+# Python backend for club management
+__pycache__/
+# Python compiled files
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+# Local environment variables
+.env
+# Virtual environment for testing
+venv/
+.venv
+
+# Teacher IDE settings
+.vscode/
+.idea/
+
+# Local development & testing
+instance/
+.pytest_cache/
+# Test coverage reports
+.coverage
+htmlcov/
+
+# Staff computer files
+.DS_Store
+Thumbs.db
